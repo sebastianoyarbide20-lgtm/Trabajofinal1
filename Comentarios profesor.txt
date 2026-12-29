@@ -1,0 +1,19 @@
+El trabajo está muy buen en cuanto a la evaluación económica y financiera, incluso accedieron a información primaria. Veo que también dieronl tratamiento a la inflación, y emplearon metodologías específicas para la determinación de la tasa de rendimiento requerida y el análisis de las alternativas de financiamiento. Les paso mis comentarios:
+
+Diagnóstico del problema. Ampliar la descripción del funcionamiento actual del sistema de transporte, la dependencia de la disponibilidad de los vehículos particulares de los asociados y sus consecuencias sobre la gestión operativa de la cooperativa.
+
+Objetivos y alcance. Si la factibilidad técnica ya fue determinada, mencionarlo como un antecedente a esta evaluación. Y esa factibilidad no estaría dentro de los objetivos de éste trabajo.
+
+Beneficios del proyecto. Explicitar mejor los beneficios operativos y organizacionales derivados de contar con un vehículo propio, aun cuando no resulte posible cuantificarlos monetariamente.
+
+Costos evitables y situación base optimizada. Profundizar la fundamentación de los ahorros proyectados, especialmente los correspondientes a reparaciones y pagos por disponibilidad. Considerar posibles mejoras administrativas del sistema actual que pudieran implementarse sin efectuar la inversión.
+
+VAN ajustado. Este punto me gustó mucho. Me gustaría que ampliaran la fundamentación conceptual y bibliográfica de la metodología utilizada. Como guía podrían tomar estas aclaraciones: Justificar la tasa de descuento aplicada al flujo de la deuda y explicar la coincidencia entre el VAN ajustado y el VAN del inversionista. Asimismo, analizar el criterio de decisión aplicable cuando el VAN del proyecto puro resulta negativo y el VAN ajustado es positivo.
+
+Financiamiento del INAES. Explicitar los requisitos institucionales, administrativos y financieros necesarios para acceder al préstamo.
+
+Análisis de sensibilidad. Como adicional, estaría bueno si pueden complementar el análisis unidimensional realizado con escenarios que contemplen modificaciones simultáneas de las principales variables y sus efectos sobre la rentabilidad y la capacidad de pago.
+
+Recomendaciones adicionales. Integrar los resultados económicos y financieros con los beneficios operativos y organizacionales, explicitando las condiciones que sustentan la recomendación y las acciones de seguimiento y control posteriores a la inversión.
+
+Bueno, eso es todo. Denle un enfoque práctico a mis comentarios así ya puedo darles el OK
